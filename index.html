@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Fidget World 💗</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header><div class="brand">🎀 <div><h1>Fidget World</h1><p>Dunia mainan kecil yang bikin happy</p></div></div>
+<div class="stats"><span>🪙 <b id="coins">120</b></span><span>⭐ Lv.<b id="level">1</b></span><div class="xp"><small id="xpText">0/100 XP</small><i id="xpBar"></i></div></div></header>
+<section class="hero"><div><label>✨ FIDGET ZONE</label><h2>Mainkan. Kumpulkan. Santai.</h2><p>Pilih mainan favoritmu dan nikmati interaksi kecil yang memuaskan.</p></div><div class="cloud">☁️ 💗 ☁️</div></section>
+<div class="layout">
+<aside><h3>🎮 Mainan</h3>
+<button class="tab active" data-game="popit">🟣 Pop It <b>35</b></button>
+<button class="tab" data-game="slime">🫧 Slime <b>1</b></button>
+<button class="tab" data-game="squishy">🧸 Squishy <b>3</b></button>
+<button class="tab" data-game="spinner">🌀 Spinner <b>1</b></button>
+<div class="mission"><strong>🎯 Misi Hari Ini</strong><p>Interaksi dengan 20 mainan</p><div class="bar"><i id="missionBar"></i></div><small id="missionCount">0/20</small></div>
+<button id="reset">↻ Reset Progress</button></aside>
+<main><div class="gameHead"><div><small>SEKARANG DIMAINKAN</small><h2 id="title">Pop It</h2></div><span>+<b id="reward">2</b> 🪙</span></div>
+<div id="game"></div>
+<section class="collection"><div><h3>🎁 Koleksi Mainan</h3><p>Mainkan untuk membuka item baru.</p></div><div class="items"><div>🟣<small>Pop It</small></div><div>🫧<small>Slime</small></div><div>🧸<small>Squishy</small></div><div>🌀<small>Spinner</small></div><div class="locked">🔒<small>?</small></div></div></section>
+</main></div></div><div id="toast"></div>
+<script src="script.js"></script>
+</body></html>
